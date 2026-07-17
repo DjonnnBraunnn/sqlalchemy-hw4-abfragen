@@ -1,4 +1,4 @@
-# Python Advanced — Homework 4: SQLAlchemy Queries (Abfragen)
+# SQLAlchemy ORM Queries
 
 This project demonstrates how to work with **SQLAlchemy ORM** in Python.  
 It covers creating tables, inserting initial data, reading, updating, and performing aggregated queries using `GROUP BY` and `HAVING`.
@@ -59,7 +59,7 @@ README.md          # Project description
 ```bash
 git init
 git add .
-git commit -m "HW4: SQLAlchemy Queries (Abfragen) — clean SQLAlchemy only"
+git commit -m "Project 4: SQLAlchemy Queries (Abfragen) — clean SQLAlchemy only"
 git branch -M main
 git remote add origin https://github.com/YOUR_GITHUB_USERNAME/sqlalchemy-hw4-abfragen.git
 git push -u origin main
