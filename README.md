@@ -61,6 +61,6 @@ git init
 git add .
 git commit -m "Project 4: SQLAlchemy Queries (Abfragen) — clean SQLAlchemy only"
 git branch -M main
-git remote add origin https://github.com/YOUR_GITHUB_USERNAME/sqlalchemy-hw4-abfragen.git
+git remote add origin https://github.com/DjonnnBraunnn/sqlalchemy-orm-queries.git
 git push -u origin main
 ```
